@@ -1,5 +1,5 @@
 {
-  "next_index": 52,
+  "next_index": 66,
   "checked": {
     "Санкт-Петербург": {
       "time": "2026-12-03T00:39:52+00:00",
@@ -240,62 +240,67 @@
       "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Кострома": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "features": 104,
-      "server": "https://overpass.private.coffee/api/interpreter"
+      "time": "2026-12-07T11:43:38+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Владимир": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "features": 224,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Калуга": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "features": 195,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Орёл": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Саранск": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "features": 81,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Йошкар-Ола": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "features": 88,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Набережные Челны": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "features": 282,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Магнитогорск": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "features": 87,
-      "server": "https://overpass.kumi.systems/api/interpreter"
+      "time": "2026-12-07T11:43:38+00:00",
+      "features": 88,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Нальчик": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Грозный": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Владикавказ": {
-      "time": "2026-11-29T10:36:28+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "features": 92,
+      "server": "https://overpass.kumi.systems/api/interpreter"
     },
     "Ставрополь": {
-      "time": "2026-11-29T10:36:28+00:00",
+      "time": "2026-12-07T11:43:38+00:00",
       "error": "HTTP Error 504: Gateway Timeout"
     },
     "Сочи": {
-      "time": "2026-11-30T11:49:17+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Новороссийск": {
-      "time": "2026-11-30T11:49:17+00:00",
-      "error": "The read operation timed out"
+      "time": "2026-12-07T11:43:38+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Анапа": {
       "time": "2026-11-30T11:49:17+00:00",
