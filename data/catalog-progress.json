@@ -1,5 +1,5 @@
 {
-  "next_index": 14,
+  "next_index": 28,
   "checked": {
     "Санкт-Петербург": {
       "time": "2026-12-17T08:34:09+00:00",
@@ -67,67 +67,61 @@
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Волгоград": {
-      "time": "2026-12-11T18:20:28+00:00",
-      "features": 416,
-      "server": "https://overpass-api.de/api/interpreter"
+      "time": "2026-12-18T08:26:28+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Красноярск": {
-      "time": "2026-12-11T18:20:28+00:00",
+      "time": "2026-12-18T08:26:28+00:00",
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Саратов": {
-      "time": "2026-12-11T18:20:28+00:00",
+      "time": "2026-12-18T08:26:28+00:00",
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Тюмень": {
-      "time": "2026-12-11T18:20:28+00:00",
-      "features": 584,
-      "server": "https://overpass-api.de/api/interpreter"
+      "time": "2026-12-18T08:26:28+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Тольятти": {
-      "time": "2026-12-11T18:20:28+00:00",
+      "time": "2026-12-18T08:26:28+00:00",
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Ижевск": {
-      "time": "2026-12-11T18:20:28+00:00",
+      "time": "2026-12-18T08:26:28+00:00",
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Барнаул": {
-      "time": "2026-12-11T18:20:28+00:00",
-      "features": 175,
-      "server": "https://overpass-api.de/api/interpreter"
+      "time": "2026-12-18T08:26:28+00:00",
+      "error": "HTTP Error 504: Gateway Timeout"
     },
     "Ульяновск": {
-      "time": "2026-12-11T18:20:28+00:00",
-      "features": 482,
-      "server": "https://overpass.private.coffee/api/interpreter"
+      "time": "2026-12-18T08:26:28+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Иркутск": {
-      "time": "2026-12-11T18:20:28+00:00",
+      "time": "2026-12-18T08:26:28+00:00",
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Хабаровск": {
-      "time": "2026-12-11T18:20:28+00:00",
+      "time": "2026-12-18T08:26:28+00:00",
       "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Ярославль": {
-      "time": "2026-12-11T18:20:28+00:00",
-      "features": 169,
-      "server": "https://overpass-api.de/api/interpreter"
+      "time": "2026-12-18T08:26:28+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Владивосток": {
-      "time": "2026-12-11T18:20:28+00:00",
-      "features": 539,
-      "server": "https://overpass.kumi.systems/api/interpreter"
+      "time": "2026-12-18T08:26:28+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Махачкала": {
-      "time": "2026-12-12T16:59:10+00:00",
-      "features": 117,
-      "server": "https://overpass-api.de/api/interpreter"
+      "time": "2026-12-18T08:26:28+00:00",
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     "Томск": {
-      "time": "2026-12-12T16:59:10+00:00",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "time": "2026-12-18T08:26:28+00:00",
+      "features": 251,
+      "server": "https://overpass.kumi.systems/api/interpreter"
     },
     "Оренбург": {
       "time": "2026-12-12T16:59:10+00:00",
