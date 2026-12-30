@@ -1,25 +1,25 @@
 {
-  "next_index": 86,
+  "next_index": 4,
   "checked": {
     "Санкт-Петербург": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "features": 2445,
-      "server": "https://overpass-api.de/api/interpreter"
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 2442,
+      "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Москва": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "features": 7232,
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 7240,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Казань": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-30T09:29:52+00:00",
       "features": 543,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Нижний Новгород": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-30T09:29:52+00:00",
       "features": 426,
-      "server": "https://overpass-api.de/api/interpreter"
+      "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Екатеринбург": {
       "time": "2026-12-24T08:58:13+00:00",
@@ -429,49 +429,54 @@
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Гатчина": {
-      "time": "2026-12-23T08:53:13+00:00",
+      "time": "2026-12-30T09:29:52+00:00",
       "features": 73,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Колпино": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "features": 248,
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 249,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Пушкин": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "features": 256,
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 257,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Всеволожск": {
-      "time": "2026-12-23T08:53:13+00:00",
+      "time": "2026-12-30T09:29:52+00:00",
       "features": 223,
-      "server": "https://overpass-api.de/api/interpreter"
+      "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Сестрорецк": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 147,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Петергоф": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 125,
+      "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Кингисепп": {
-      "time": "2026-12-23T08:53:13+00:00",
+      "time": "2026-12-30T09:29:52+00:00",
       "features": 24,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Тихвин": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 26,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Луга": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 35,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Волхов": {
-      "time": "2026-12-23T08:53:13+00:00",
-      "error": "Expecting value: line 1 column 1 (char 0)"
+      "time": "2026-12-30T09:29:52+00:00",
+      "features": 16,
+      "server": "https://overpass-api.de/api/interpreter"
     }
   }
 }
