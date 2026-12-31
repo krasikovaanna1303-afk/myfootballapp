@@ -1,5 +1,5 @@
 {
-  "next_index": 4,
+  "next_index": 18,
   "checked": {
     "Санкт-Петербург": {
       "time": "2026-12-30T09:29:52+00:00",
@@ -22,72 +22,73 @@
       "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Екатеринбург": {
-      "time": "2026-12-24T08:58:13+00:00",
-      "error": "HTTP Error 504: Gateway Timeout"
+      "time": "2026-12-31T09:33:51+00:00",
+      "features": 838,
+      "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Новосибирск": {
-      "time": "2026-12-24T08:58:13+00:00",
-      "features": 490,
-      "server": "https://overpass-api.de/api/interpreter"
+      "time": "2026-12-31T09:33:51+00:00",
+      "features": 491,
+      "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Самара": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-31T09:33:51+00:00",
       "features": 460,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Краснодар": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-31T09:33:51+00:00",
       "features": 621,
-      "server": "https://overpass-api.de/api/interpreter"
+      "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Ростов-на-Дону": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-31T09:33:51+00:00",
       "features": 426,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Уфа": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-31T09:33:51+00:00",
       "features": 310,
-      "server": "https://overpass-api.de/api/interpreter"
-    },
-    "Челябинск": {
-      "time": "2026-12-24T08:58:13+00:00",
-      "features": 1111,
       "server": "https://overpass.private.coffee/api/interpreter"
     },
+    "Челябинск": {
+      "time": "2026-12-31T09:33:51+00:00",
+      "features": 1132,
+      "server": "https://overpass-api.de/api/interpreter"
+    },
     "Пермь": {
-      "time": "2026-12-24T08:58:13+00:00",
-      "features": 325,
+      "time": "2026-12-31T09:33:51+00:00",
+      "features": 332,
       "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Омск": {
-      "time": "2026-12-24T08:58:13+00:00",
-      "features": 586,
-      "server": "https://overpass.private.coffee/api/interpreter"
+      "time": "2026-12-31T09:33:51+00:00",
+      "features": 602,
+      "server": "https://overpass-api.de/api/interpreter"
     },
     "Воронеж": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-31T09:33:51+00:00",
       "features": 398,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Волгоград": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-31T09:33:51+00:00",
       "features": 416,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Красноярск": {
-      "time": "2026-12-24T08:58:13+00:00",
+      "time": "2026-12-31T09:33:51+00:00",
       "features": 448,
-      "server": "https://overpass-api.de/api/interpreter"
+      "server": "https://overpass.private.coffee/api/interpreter"
     },
     "Саратов": {
-      "time": "2026-12-25T09:09:20+00:00",
-      "features": 296,
+      "time": "2026-12-31T09:33:51+00:00",
+      "features": 299,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Тюмень": {
-      "time": "2026-12-25T09:09:20+00:00",
-      "features": 587,
+      "time": "2026-12-31T09:33:51+00:00",
+      "features": 588,
       "server": "https://overpass-api.de/api/interpreter"
     },
     "Тольятти": {
